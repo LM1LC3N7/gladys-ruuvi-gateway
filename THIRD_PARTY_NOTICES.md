@@ -40,5 +40,4 @@ the official documentation of Ruuvi, cited below.
   - Data format 3 (RAWv1):
     https://docs.ruuvi.com/communication/bluetooth-advertisements/data-format-3-rawv1
 
-Ruuvi, RuuviTag and Ruuvi Gateway are trademarks of Ruuvi Innovations Ltd;
-this connector is free, unofficial and not affiliated with Ruuvi.
+Ruuvi, RuuviTag, Ruuvi Gateway and the Ruuvi logo are trademarks of Ruuvi Innovations Ltd. This integration is free, unofficial and is not affiliated with, endorsed or sponsored by Ruuvi Innovations Ltd.

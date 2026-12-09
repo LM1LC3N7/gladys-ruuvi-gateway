@@ -233,5 +233,4 @@ envoyer ne sont jamais lues.
 [ruuvi/docs](https://github.com/ruuvi/docs)) : l'API locale de la passerelle
 et les formats de données des capteurs. Aucun code d'un autre projet n'est
 porté ; les pages utilisées sont listées dans `THIRD_PARTY_NOTICES.md`.
-Ruuvi, RuuviTag et Ruuvi Gateway sont des marques de Ruuvi Innovations Ltd ;
-ce connecteur est libre et non officiel.
+Ruuvi, RuuviTag, Ruuvi Gateway et le logo Ruuvi sont des marques de Ruuvi Innovations Ltd. Cette intégration est libre, non officielle, sans lien avec Ruuvi Innovations Ltd ni approuvée par Ruuvi Innovations Ltd.

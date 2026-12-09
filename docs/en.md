@@ -210,6 +210,4 @@ Written from the developer documentation of Ruuvi
 ([docs.ruuvi.com](https://docs.ruuvi.com), repository
 [ruuvi/docs](https://github.com/ruuvi/docs)): the local API of the gateway
 and the data formats of the tags. No code of another project is ported; the
-pages used are listed in `THIRD_PARTY_NOTICES.md`. Ruuvi, RuuviTag and Ruuvi
-Gateway are trademarks of Ruuvi Innovations Ltd; this connector is free and
-unofficial.
+pages used are listed in `THIRD_PARTY_NOTICES.md`. Ruuvi, RuuviTag, Ruuvi Gateway and the Ruuvi logo are trademarks of Ruuvi Innovations Ltd. This integration is free, unofficial and is not affiliated with, endorsed or sponsored by Ruuvi Innovations Ltd.

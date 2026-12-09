@@ -79,5 +79,5 @@ ported. The pages used are listed in
 
 ## License
 
-Apache-2.0 ([LICENSE](LICENSE)). Ruuvi, RuuviTag and Ruuvi Gateway are
-trademarks of Ruuvi Innovations Ltd.
+Apache-2.0 ([LICENSE](LICENSE)). Ruuvi, RuuviTag, Ruuvi Gateway and the Ruuvi logo are
+trademarks of Ruuvi Innovations Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Ruuvi Innovations Ltd.

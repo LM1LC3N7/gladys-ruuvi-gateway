@@ -104,3 +104,4 @@
   tested), so another key is tried at once after a restart.
 - **Interval**: 2 minutes by default (1 to 60).
 - **Bluetooth**: none in the container; the gateway listens to the tags.
+- Logo (2026-12-09): none, ruuvi.com/terms (Ruuvi® Trademark) allows the logo only in connection with the sale or distribution of original Ruuvi products or services, and the word mark to name compatible products; mention kept and completed; owner Ruuvi Innovations Ltd read there.
